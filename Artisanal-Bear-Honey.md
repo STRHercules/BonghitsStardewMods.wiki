@@ -1,0 +1,116 @@
+## Creating the Bear Honey Mead
+
+## Artisanal Mead Keg
+ - This custom Keg is unlocked at Farming level 4. This does not operate as a standard keg.
+    * Crafting Recipe: `125 Wood, 2 Pine Tar, 2 Oak Resin`
+    * This Keg has a unique recipe which allows you to use any 12 standard Honey to convert into a flavored Honey Mead to use for Aging. (This is for those of you who do not have access to bears yet) (The Mead will retain the flavor/name of whatever flavored honey you use, but will lose then when aging with fruits)
+    * This will also accept `Jar of Honey` from your bears to create `Bear Honey Mead` This unique Keg will take 10 hours, but has a 10% chance to **quadrouple** your mead!
+
+## Vanilla Keg
+- 2% Chance to double your Mead!
+- Ready in 8 Hours
+
+## Gold Keg
+- 5% Chance to double your Mead!
+- Ready in 7.2 Hours
+
+## Diamond Keg
+- 10% Chance to double your Mead!
+- Ready in 6.4 Hours
+
+## Iridium Keg
+- 12% Chance to double your Mead!
+- Ready in 5.8 Hours
+
+## Radioactive Keg
+- 15% Chance to double your Mead!
+- Ready in 5.25 Hours
+
+## Prismatic Keg
+- 20% Chance to double your Mead!
+- Ready in 4.7 Hours
+
+
+## Aging Your Bear Honey Mead!
+
+### Vanilla Jar
+
+- 2% Chance to double your Aged Mead
+- Takes 2 of any 3 Fruit (Modded fruits should work as long as their mod creator tagged them as fruit) So 6 Fruit total. 
+- Aging the mead takes into account the price of the fruit used.
+   * The mead has a random chance to take one of the 3 fruit as the primary focus. That primary fruit will have their value multipled by 2.5. Every other fruit used by 2. There is then 1000 value added, as well as a 5% increase.
+   * These will stack independently depending on the primary fruit chosen in creation.
+
+- Ready in 50 Hours
+
+### Steel MPS Jar
+
+- 5% Chance to double your Aged Mead
+- Takes 2 of any 3 Fruit (Modded fruits should work as long as their mod creator tagged them as fruit) So 6 Fruit total. 
+- Aging the mead takes into account the price of the fruit used.
+
+   * The mead has a random chance to take one of the 3 fruit as the primary focus. That primary fruit will have their value multipled by 2.5. Every other fruit used by 2. There is then 1200 value added, as well as a 10% increase.
+
+   * These will stack independently depending on the primary fruit chosen in creation.
+
+- Ready in 41 Hours
+
+### Gold MPS Jar
+
+- 10% Chance to double your Aged Mead
+- Takes 2 of any 3 Fruit (Modded fruits should work as long as their mod creator tagged them as fruit) So 6 Fruit total. 
+- Aging the mead takes into account the price of the fruit used.
+
+   * The mead has a random chance to take one of the 3 fruit as the primary focus. That primary fruit will have their value multipled by 2.5. Every other fruit used by 2. There is then 1500 value added, as well as a 12% increase.
+
+   * These will stack independently depending on the primary fruit chosen in creation.
+
+- Ready in 33 Hours
+
+### Diamond MPS Jar
+
+- 15% Chance to double your Aged Mead
+- Takes 2 of any 3 Fruit (Modded fruits should work as long as their mod creator tagged them as fruit) So 6 Fruit total. 
+- Aging the mead takes into account the price of the fruit used.
+
+   * The mead has a random chance to take one of the 3 fruit as the primary focus. That primary fruit will have their value multipled by 2.5. Every other fruit used by 2. There is then 2000 value added, as well as a 15% increase.
+
+   * These will stack independently depending on the primary fruit chosen in creation.
+
+- Ready in 25 Hours
+
+### Iridium MPS Jar
+
+- 20% Chance to double your Aged Mead
+- Takes 2 of any 3 Fruit (Modded fruits should work as long as their mod creator tagged them as fruit) So 6 Fruit total. 
+- Aging the mead takes into account the price of the fruit used.
+
+   * The mead has a random chance to take one of the 3 fruit as the primary focus. That primary fruit will have their value multipled by 2.5. Every other fruit used by 2. There is then 2200 value added, as well as a 18% increase.
+
+   * These will stack independently depending on the primary fruit chosen in creation.
+
+- Ready in 16 Hours
+
+### Radioactive MPS Jar
+
+- 25% Chance to double your Aged Mead
+- Takes 2 of any 3 Fruit (Modded fruits should work as long as their mod creator tagged them as fruit) So 6 Fruit total. 
+- Aging the mead takes into account the price of the fruit used.
+
+   * The mead has a random chance to take one of the 3 fruit as the primary focus. That primary fruit will have their value multipled by 2.5. Every other fruit used by 2. There is then 2500 value added, as well as a 20% increase.
+
+   * These will stack independently depending on the primary fruit chosen in creation.
+
+- Ready in 16 Hours
+
+### Primsatic MPS Jar
+
+- 30% Chance to double your Aged Mead
+- Takes 2 of any 3 Fruit (Modded fruits should work as long as their mod creator tagged them as fruit) So 6 Fruit total. 
+- Aging the mead takes into account the price of the fruit used.
+
+   * The mead has a random chance to take one of the 3 fruit as the primary focus. That primary fruit will have their value multipled by 2.5. Every other fruit used by 2. There is then 3500 value added, as well as a 30% increase.
+
+   * These will stack independently depending on the primary fruit chosen in creation.
+
+- Ready in 12 Hours
