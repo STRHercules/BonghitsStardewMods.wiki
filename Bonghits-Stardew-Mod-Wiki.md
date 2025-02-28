@@ -37,7 +37,7 @@
 - Ready in 4.7 Hours
 
 
-## Aging Your Bear Honey Mead!
+## Aging Your (Bear) Honey Mead!
 
 ### Vanilla Jar
 
