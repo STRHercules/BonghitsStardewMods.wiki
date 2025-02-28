@@ -16,23 +16,23 @@
 - 2% Chance to double your Mead!
 - Ready in 8 Hours
 
-### Gold Keg
+### Gold Keg (SVE Users)
 - 5% Chance to double your Mead!
 - Ready in 7.2 Hours
 
-### Diamond Keg
+### Diamond Keg  (SVE Users)
 - 10% Chance to double your Mead!
 - Ready in 6.4 Hours
 
-### Iridium Keg
+### Iridium Keg  (SVE Users)
 - 12% Chance to double your Mead!
 - Ready in 5.8 Hours
 
-### Radioactive Keg
+### Radioactive Keg  (SVE Users)
 - 15% Chance to double your Mead!
 - Ready in 5.25 Hours
 
-### Prismatic Keg
+### Prismatic Keg  (SVE Users)
 - 20% Chance to double your Mead!
 - Ready in 4.7 Hours
 
