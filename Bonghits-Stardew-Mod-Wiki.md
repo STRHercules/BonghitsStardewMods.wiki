@@ -1,4 +1,5 @@
 # Artisan Bear Honey
+   * This mod will enable special recipes for the Standard Keg, the Artisanal Keg, and all Machine Progression System Kegs to use the `Jar of Honey` from **Stardew Valley Expanded** if it is installed. If the user does not have SVE, the default recipe to acquire Mead will be 12x Honey in the Artisanal Mead Keg.
 
 ## Creating the Bear Honey Mead
 
