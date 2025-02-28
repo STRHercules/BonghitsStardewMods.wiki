@@ -2,6 +2,7 @@
    * This mod enables a custom Big Machine - The Artisanal Mead Keg.
    * This mod will enable special recipes for the Standard Keg, the Artisanal Mead Keg, and all Machine Progression System Kegs to use the `Jar of Honey` from **Stardew Valley Expanded** if it is installed. If the user does not have SVE, the default recipe to acquire Mead will be `12x Honey` in the Artisanal Mead Keg.
    * Copying the quality of input items can be toggled on or off in the mod config settings. It is set to auto/on if you have a 'keeps quality' mod installed.
+   * Custom Buffs! I condensed the buffs given by the meads into a singular contained buff to save space. Gave them a little flavor text.
 
 ## Brewing the Honey Mead
 
