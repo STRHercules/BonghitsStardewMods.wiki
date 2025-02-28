@@ -9,7 +9,7 @@
     * Crafting Recipe: `125 Wood, 2 Pine Tar, 2 Oak Resin`
     * This Keg has a unique recipe which allows you to use any 12 standard Honey to convert into a flavored Honey Mead to use for Aging. There is a 2% Chance to Double your Mead using this method. *(This is for those of you who do not have access to bears yet)* **(The Mead will retain the flavor/name of whatever flavored honey you use, but will lose then when aging with fruits)**
     * This will also accept `Jar of Honey` from your bears to create `Bear Honey Mead` This unique Keg will take 16 hours, but has a 2% chance to **quadrouple** your mead!
-    * For now, Artisanal Keg is the only way to produce Honey Mead for Non-SVE users. MPS Kegs will be added at a later date.
+    * For now, Artisanal Mead Keg is the only way to produce Honey Mead for Non-SVE users. MPS Kegs will be added at a later date.
 
 ### Vanilla Keg
 - 2% Chance to double your Mead!
