@@ -8,7 +8,7 @@
  - This custom Keg is unlocked at `Farming level 4`. This does not operate as a standard keg so standard recipes do not work - no shortcuts!
     * Crafting Recipe: `125 Wood, 2 Pine Tar, 2 Oak Resin`
     * This Keg has a unique recipe which allows you to use any 12 standard Honey to convert into a flavored Honey Mead to use for Aging. There is a 2% Chance to Double your Mead using this method. *(This is for those of you who do not have access to bears yet)* **(The Mead will retain the flavor/name of whatever flavored honey you use, but will lose then when aging with fruits)**
-    * This will also accept `Jar of Honey` from your bears to create `Bear Honey Mead` This unique Keg will take 10 hours, but has a 10% chance to **quadrouple** your mead!
+    * This will also accept `Jar of Honey` from your bears to create `Bear Honey Mead` This unique Keg will take 16 hours, but has a 2% chance to **quadrouple** your mead!
 
 ### Vanilla Keg
 - 2% Chance to double your Mead!
