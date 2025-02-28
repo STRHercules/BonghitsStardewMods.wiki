@@ -1,32 +1,34 @@
+# Artisan Bear Honey
+
 ## Creating the Bear Honey Mead
 
-## Artisanal Mead Keg
+### Artisanal Mead Keg
  - This custom Keg is unlocked at Farming level 4. This does not operate as a standard keg.
     * Crafting Recipe: `125 Wood, 2 Pine Tar, 2 Oak Resin`
     * This Keg has a unique recipe which allows you to use any 12 standard Honey to convert into a flavored Honey Mead to use for Aging. (This is for those of you who do not have access to bears yet) (The Mead will retain the flavor/name of whatever flavored honey you use, but will lose then when aging with fruits)
     * This will also accept `Jar of Honey` from your bears to create `Bear Honey Mead` This unique Keg will take 10 hours, but has a 10% chance to **quadrouple** your mead!
 
-## Vanilla Keg
+### Vanilla Keg
 - 2% Chance to double your Mead!
 - Ready in 8 Hours
 
-## Gold Keg
+### Gold Keg
 - 5% Chance to double your Mead!
 - Ready in 7.2 Hours
 
-## Diamond Keg
+### Diamond Keg
 - 10% Chance to double your Mead!
 - Ready in 6.4 Hours
 
-## Iridium Keg
+### Iridium Keg
 - 12% Chance to double your Mead!
 - Ready in 5.8 Hours
 
-## Radioactive Keg
+### Radioactive Keg
 - 15% Chance to double your Mead!
 - Ready in 5.25 Hours
 
-## Prismatic Keg
+### Prismatic Keg
 - 20% Chance to double your Mead!
 - Ready in 4.7 Hours
 
