@@ -8,7 +8,7 @@
 ### Artisanal Mead Keg (Non-SVE or Early Player)
  - This custom Keg is unlocked at `Farming level 4`. This does not operate as a standard keg so standard recipes do not work - no shortcuts!
     * Crafting Recipe: `125 Wood, 2 Pine Tar, 2 Oak Resin`
-    * This Keg has a unique recipe which allows you to use any 12 standard Honey to convert into a flavored Honey Mead to use for Aging. There is a 2% Chance to Double your Mead using this method. *(This is for those of you who do not have access to bears)* **(The Mead will retain the flavor/name of whatever flavored honey you use, but will lose them when aging with fruits and adopt fruit names)**
+    * This Keg has a unique recipe which allows you to use any 12 standard Honey to convert into a flavored Honey Mead to use for Aging. There is a 5% Chance to Double your Mead using this method. *(This is for those of you who do not have access to bears)* **(The Mead will retain the flavor/name of whatever flavored honey you use, but will lose them when aging with fruits and adopt fruit names)**
     * This will also accept `Jar of Honey` from your bears to create `Bear Honey Mead` This unique Keg will take 16 hours, but has a 2% chance to **quadrouple** your mead!
     * For now, Artisanal Mead Keg is the only way to produce Honey Mead for Non-SVE users. MPS Kegs will be added at a later date.
 
