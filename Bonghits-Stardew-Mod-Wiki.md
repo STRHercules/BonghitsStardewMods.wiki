@@ -12,7 +12,7 @@
     * This will also accept `Jar of Honey` from your bears to create `Bear Honey Mead` This unique Keg will take 16 hours, but has a 2% chance to **quadrouple** your mead!
     * For now, Artisanal Mead Keg is the only way to produce Honey Mead for Non-SVE users. MPS Kegs will be added at a later date.
 
-### Vanilla Keg
+### Vanilla Keg (SVE Users)
 - 2% Chance to double your Mead!
 - Ready in 8 Hours
 
