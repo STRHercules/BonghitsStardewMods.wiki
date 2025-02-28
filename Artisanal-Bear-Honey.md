@@ -2,6 +2,8 @@
 
 ## Creating the Bear Honey Mead
 
+   * Copying the quality of inout items can be toggled on or off in the mod config settings. It is set to auto/on if you have a 'keeps quality' mod installed.
+
 ### Artisanal Mead Keg
  - This custom Keg is unlocked at `Farming level 4`. This does not operate as a standard keg so standard recipes do not work - no shortcuts!
     * Crafting Recipe: `125 Wood, 2 Pine Tar, 2 Oak Resin`
